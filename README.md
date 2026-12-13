@@ -1,6 +1,6 @@
 # DTW Hardware Accelerator for m⁶A Detection on PYNQ-Z2
 
-This project provides a full edge-computing hardware–software stack to accelerate the detection of m⁶A RNA modifications directly from raw nanopore electrical signals using a custom Dynamic Time Warping (DTW) systolic array on a Zynq-7000 SoC (PYNQ-Z2).
+This presented project provides a full edge-computing hardware–software stack to accelerate the detection of m⁶A RNA modifications directly from raw nanopore electrical signals using a custom Dynamic Time Warping (DTW) systolic array on a Zynq-7000 SoC (PYNQ-Z2).
 
 ## Project Structure
 
